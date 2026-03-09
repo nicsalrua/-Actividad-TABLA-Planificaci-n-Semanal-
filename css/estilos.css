@@ -1,0 +1,128 @@
+body {
+    background-color: #f0f0f0;
+    font-family: Arial, sans-serif;
+    padding: 20px;
+}
+
+.container {
+    max-width: 1100px;
+    margin: 0 auto;
+    background-color: #e9eddb; /* El color crema de fondo de la imagen */
+    border: 1px solid #444;
+}
+
+.main-title {
+    text-align: center;
+    font-weight: bold;
+    font-size: 22px;
+    padding: 15px;
+    background-color: white;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+td, th {
+    border: 1px solid #666;
+    padding: 5px;
+    font-size: 13px;
+}
+
+.text-center { text-align: center; }
+.bold { font-weight: bold; }
+.normal { font-weight: normal; font-size: 11px; }
+
+/* Colores de cabeceras */
+.header-blue { background-color: #5dbcd2; color: white; }
+.light-blue-row { background-color: #a8dadc; }
+.header-orange { background-color: #ffcc00; border-top: 1px solid #666; padding: 5px; }
+.header-blue-dark { background-color: #4a86e8; color: white; padding: 5px; border-top: 1px solid #666; }
+
+.col-side { width: 30%; background-color: #5dbcd2; font-size: 12px; }
+.empty-cell { background-color: #e9eddb; }
+
+/* Estilo de cajas de selección */
+.box {
+    display: inline-block;
+    width: 30px;
+    height: 15px;
+    border: 1px solid #333;
+    background-color: white;
+    vertical-align: middle;
+    margin-left: 5px;
+}
+
+.grid-options {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    padding: 10px;
+}
+
+.recursos-row .label-cell {
+    background-color: #fdfd96;
+    font-weight: bold;
+    width: 15%;
+}
+
+.apps-label {
+    background-color: #fdfd96;
+    padding: 10px;
+    display: inline-block;
+    border-right: 1px solid #666;
+}
+
+/* Aula del Futuro */
+.aula-futuro-grid {
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    text-align: center;
+}
+
+.zona {
+    font-weight: bold;
+    padding: 10px 0;
+    color: black;
+    border: 1px solid #666;
+}
+
+.zona-empty {
+    height: 50px;
+    border: 1px solid #666;
+    background-color: #e9eddb;
+}
+
+.interactua { background-color: #ff33cc; }
+.investiga { background-color: #b19cd9; }
+.desarrolla { background-color: #ff0000; color: white; }
+.crea { background-color: #90ee90; }
+.explora { background-color: #ffff00; }
+.presenta { background-color: #ff8c00; }
+
+.otros-espacios {
+    background-color: #ffcc00;
+    padding: 5px;
+    font-weight: bold;
+}
+
+.contexto-grid {
+    display: flex;
+    justify-content: space-around;
+    padding: 10px;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+/* Tabla de actividades */
+.activities-header {
+    background-color: #5dbcd2;
+    color: white;
+}
+
+.activities-table tr {
+    height: 35px;
+}
+
+.border-top { border-top: 1px solid #666; }
